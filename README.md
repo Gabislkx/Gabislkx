@@ -9,7 +9,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <div align="center">
 
@@ -18,7 +18,7 @@
     <td align="center" valign="top">
       <img src="https://count.getloli.com/get/@Gabislkx?theme=rule34" alt="Contador de visitas" />
       <br /><br />
-      <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições de Gabislkx" />
+      <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=ef4444&dates=b91c1c" alt="Sequência de contribuições de Gabislkx" />
     </td>
     <td align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/lateral-gabislkx-perigo.gif" alt="Alerta de perigo" width="400" />
@@ -28,7 +28,7 @@
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Estatísticas &amp; Atividade</h2>
 
@@ -38,7 +38,7 @@
 
 <br /><br />
 
-<img src="https://ghchart.rshah.org/ef4444/Gabislkx" alt="Calendário de contribuições" width="95%" />
+<img src="https://ghchart.rshah.org/dc2626/Gabislkx" alt="Calendário de contribuições" width="95%" />
 
 <!--
 COBRINHA: só descomente depois de rodar o workflow snake.yml com sucesso
@@ -51,39 +51,37 @@ e confirmar que a branch "output" existe no repositório.
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Linguagens mais usadas</h2>
 
-<!-- BLOCO 1 (baixo risco): mesmo endpoint top-langs que já carregou no seu perfil -->
 <div align="center">
 
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Lista&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&icon_color=dc2626" alt="Linguagens em lista" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Lista&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=ef4444&icon_color=dc2626" alt="Linguagens em lista" />
     </td>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=donut&langs_count=6&custom_title=Rosca&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em rosca" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=donut&langs_count=6&custom_title=Rosca&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=ef4444" alt="Linguagens em rosca" />
     </td>
   </tr>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=pie&langs_count=6&custom_title=Pizza&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em pizza" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=pie&langs_count=6&custom_title=Pizza&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=ef4444" alt="Linguagens em pizza" />
     </td>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=compact&langs_count=6&custom_title=Compacto&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em barra compacta" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=compact&langs_count=6&custom_title=Compacto&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=ef4444" alt="Linguagens em barra compacta" />
     </td>
   </tr>
 </table>
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Mais gráficos</h2>
 
-<!-- BLOCO 2 (médio risco): instância pública diferente. Se algum card quebrar, apague só a <td> dele. -->
 <div align="center">
 
 <table>
@@ -107,18 +105,17 @@ e confirmar que a branch "output" existe no repositório.
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Troféus</h2>
 
-<!-- BLOCO 3 (médio risco): instância pública de troféus -->
 <div align="center">
 
 <img src="https://github-profile-trophy.vercel.app/?username=Gabislkx&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Troféus do GitHub" width="95%" />
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Languages-Frameworks-Tools</h2>
 
@@ -127,37 +124,37 @@ e confirmar que a branch "output" existe no repositório.
 <table>
   <tr>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      <img src="https://cdn.simpleicons.org/html5/ef4444" width="48" height="48" alt="HTML5" />
       <br /><sub>HTML5</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+      <img src="https://cdn.simpleicons.org/css/ef4444" width="48" height="48" alt="CSS3" />
       <br /><sub>CSS3</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+      <img src="https://cdn.simpleicons.org/javascript/ef4444" width="48" height="48" alt="JavaScript" />
       <br /><sub>JavaScript</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="48" height="48" alt="React" />
+      <img src="https://cdn.simpleicons.org/react/ef4444" width="48" height="48" alt="React" />
       <br /><sub>React</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="140">
-      <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="48" height="48" alt="React Router" />
+      <img src="https://cdn.simpleicons.org/reactrouter/ef4444" width="48" height="48" alt="React Router" />
       <br /><sub>React Router</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.simpleicons.org/vite/646CFF" width="48" height="48" alt="Vite" />
+      <img src="https://cdn.simpleicons.org/vite/ef4444" width="48" height="48" alt="Vite" />
       <br /><sub>Vite</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+      <img src="https://cdn.simpleicons.org/python/ef4444" width="48" height="48" alt="Python" />
       <br /><sub>Python</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="48" height="48" alt="Git" />
+      <img src="https://cdn.simpleicons.org/git/ef4444" width="48" height="48" alt="Git" />
       <br /><sub>Git</sub>
     </td>
   </tr>
@@ -165,7 +162,7 @@ e confirmar que a branch "output" existe no repositório.
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Sobre mim &amp; Projetos</h2>
 
@@ -219,7 +216,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <h2 align="center">Contato</h2>
 
@@ -237,7 +234,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
 
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=ef4444&height=2&section=footer" width="100%" alt="" /></div>
 
 <div align="center">
 
