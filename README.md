@@ -7,10 +7,6 @@
 <h2>Maria Gabriela Bonifácio</h2>
 <sub>Estudante de Tecnologia em Sistemas de Computação na UFF e desenvolvedora front-end júnior,<br />evoluindo para back-end, full-stack e redes de computadores.</sub>
 
-<br /><br />
-
-<img src="https://komarev.com/ghpvc/?username=Gabislkx&label=Visitas&color=dc2626&style=for-the-badge" alt="Contador de visitas" />
-
 </div>
 
 ---
@@ -20,12 +16,14 @@
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api?username=Gabislkx&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true&title_color=ef4444&icon_color=dc2626&text_color=c9d1d9&ring_color=ef4444" alt="Estatísticas do GitHub de Gabislkx" />
+      <img src="https://count.getloli.com/get/@Gabislkx?theme=rule34" alt="Contador de visitas" />
+      <br /><br />
+      <img src="./profile-summary-card-output/radical/3-stats.svg" alt="Estatísticas do GitHub de Gabislkx" />
       <br /><br />
       <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições de Gabislkx" />
     </td>
     <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/lateral-gabislkx-perigo.gif" alt="Animação decorativa" width="400" />
+      <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/lateral-gabislkx-perigo.gif" alt="Alerta de perigo" width="400" />
     </td>
   </tr>
 </table>
@@ -41,10 +39,10 @@
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Linguagens%20mais%20usadas&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&icon_color=dc2626" alt="Linguagens mais usadas" />
+      <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Linguagens mais usadas" />
     </td>
     <td align="center" valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabislkx&repo=Gabislkx&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=c9d1d9" alt="Repositório em destaque" />
+      <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" alt="Repositórios por linguagem" />
     </td>
   </tr>
 </table>
@@ -55,17 +53,17 @@
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gabislkx&theme=react-dark&bg_color=0d1117&color=ef4444&line=dc2626&point=ffffff&area=true&area_color=b91c1c&hide_border=true&title_color=ef4444" alt="Gráfico de contribuições" width="95%" />
+<img src="https://ghchart.rshah.org/ef4444/Gabislkx" alt="Calendário de contribuições" width="95%" />
 
 <br /><br />
 
-<img src="https://ghchart.rshah.org/ef4444/Gabislkx" alt="Calendário de contribuições" width="95%" />
+<img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/output/github-snake-dark.svg" alt="Cobrinha de contribuições" width="95%" />
 
 </div>
 
 ---
 
-<h2 align="center">Linguagens, Frameworks e Ferramentas</h2>
+<h2 align="center">Languages-Frameworks-Tools</h2>
 
 <div align="center">
 
@@ -112,9 +110,14 @@
 
 ---
 
-<h2 align="center">Projetos</h2>
+<h2 align="center">Sobre mim &amp; Projetos</h2>
 
 <div align="center">
+
+**Maria Gabriela Bonifácio** (`Gabislkx`)  
+Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora **front-end júnior**, evoluindo para **back-end**, **full-stack** e **redes de computadores**.
+
+<br />
 
 <table>
   <tr>
@@ -167,6 +170,9 @@
 
 <a href="mailto:maria2007gabih@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="E-mail" />
+</a>
+<a href="https://wa.me/5522981274142">
+  <img src="https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=ef4444" alt="WhatsApp" />
 </a>
 <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI">
   <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" />
