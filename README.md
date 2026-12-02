@@ -1,11 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/banner-gabislkx-perigo.gif" alt="Gabislkx" width="100%" />
+<img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/banner-gabislkx-perigo.gif" alt="Banner de Gabislkx" width="100%" />
 
 <br /><br />
 
 <h2>Maria Gabriela Bonifácio</h2>
 <sub>Estudante de Tecnologia em Sistemas de Computação na UFF e desenvolvedora front-end júnior,<br />evoluindo para back-end, full-stack e redes de computadores.</sub>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=Gabislkx&label=Visitas&color=dc2626&style=for-the-badge" alt="Contador de visitas" />
 
 </div>
 
@@ -16,14 +20,12 @@
 <table>
   <tr>
     <td align="center" valign="top">
-      <img src="https://count.getloli.com/get/@Gabislkx?theme=rule34" alt="Contador de visitas" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Gabislkx&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true&title_color=ef4444&icon_color=dc2626&text_color=c9d1d9&ring_color=ef4444" alt="Estatísticas do GitHub de Gabislkx" />
       <br /><br />
-      <img src="https://github-readme-stats.vercel.app/api?username=Gabislkx&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true&title_color=ef4444&icon_color=dc2626&text_color=c9d1d9&ring_color=ef4444" alt="GitHub Stats de Gabislkx" />
-      <br /><br />
-      <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=c9d1d9&dates=8b949e" alt="GitHub Streak de Gabislkx" />
+      <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições de Gabislkx" />
     </td>
     <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/lateral-gabislkx-perigo.gif" alt="Alerta de perigo" width="400" />
+      <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/main/lateral-gabislkx-perigo.gif" alt="Animação decorativa" width="400" />
     </td>
   </tr>
 </table>
@@ -63,26 +65,26 @@
 
 ---
 
-<h2 align="center">Languages-Frameworks-Tools</h2>
+<h2 align="center">Linguagens, Frameworks e Ferramentas</h2>
 
 <div align="center">
 
 <table>
   <tr>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
       <br /><sub>HTML5</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
       <br /><sub>CSS3</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
       <br /><sub>JavaScript</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="48" height="48" alt="React" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="48" height="48" alt="React" />
       <br /><sub>React</sub>
     </td>
   </tr>
@@ -92,15 +94,15 @@
       <br /><sub>React Router</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite" />
+      <img src="https://cdn.simpleicons.org/vite/646CFF" width="48" height="48" alt="Vite" />
       <br /><sub>Vite</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="48" height="48" alt="Python" />
       <br /><sub>Python</sub>
     </td>
     <td align="center" width="140">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="48" height="48" alt="Git" />
       <br /><sub>Git</sub>
     </td>
   </tr>
@@ -110,41 +112,44 @@
 
 ---
 
-<h2 align="center">Sobre mim &amp; Projetos</h2>
+<h2 align="center">Projetos</h2>
 
 <div align="center">
-
-**Maria Gabriela Bonifácio** (`Gabislkx`)  
-Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora **front-end júnior**, evoluindo para **back-end**, **full-stack** e **redes de computadores**.
-
-<br />
 
 <table>
   <tr>
     <td align="center" width="25%">
       <br />
-      <img src="https://img.shields.io/badge/Portf%C3%B3lio-ef4444?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d1117" alt="Portfólio" />
+      <a href="https://github.com/Gabislkx/NOME-DO-REPO-PORTFOLIO">
+        <img src="https://img.shields.io/badge/Portf%C3%B3lio-ef4444?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d1117" alt="Portfólio" />
+      </a>
       <br /><br />
       <sub>Dark mode, modal de cookies e rolagem suave com GSAP, hospedado no Firebase Hosting.</sub>
       <br /><br />
     </td>
     <td align="center" width="25%">
       <br />
-      <img src="https://img.shields.io/badge/Card%C3%A1pio-dc2626?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" alt="Cardápio" />
+      <a href="https://github.com/Gabislkx/NOME-DO-REPO-CARDAPIO">
+        <img src="https://img.shields.io/badge/Card%C3%A1pio-dc2626?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" alt="Cardápio" />
+      </a>
       <br /><br />
       <sub>Aplicação de cardápio digital.</sub>
       <br /><br />
     </td>
     <td align="center" width="25%">
       <br />
-      <img src="https://img.shields.io/badge/CINEWOODY-b91c1c?style=for-the-badge&logo=themoviedatabase&logoColor=white&labelColor=0d1117" alt="CINEWOODY" />
+      <a href="https://github.com/Gabislkx/NOME-DO-REPO-CINEWOODY">
+        <img src="https://img.shields.io/badge/CINEWOODY-b91c1c?style=for-the-badge&logo=themoviedatabase&logoColor=white&labelColor=0d1117" alt="CINEWOODY" />
+      </a>
       <br /><br />
       <sub>Aplicação inspirada em streaming, com filtros interativos e consumo da API do TVMaze.</sub>
       <br /><br />
     </td>
     <td align="center" width="25%">
       <br />
-      <img src="https://img.shields.io/badge/NOX-ef4444?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0d1117" alt="NOX" />
+      <a href="https://github.com/Gabislkx/NOME-DO-REPO-NOX">
+        <img src="https://img.shields.io/badge/NOX-ef4444?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0d1117" alt="NOX" />
+      </a>
       <br /><br />
       <sub>Conceito de rede social com mapeamento de relacionamentos e estruturação de dados.</sub>
       <br /><br />
@@ -163,10 +168,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
 <a href="mailto:maria2007gabih@gmail.com">
   <img src="https://img.shields.io/badge/E--mail-0d1117?style=for-the-badge&logo=gmail&logoColor=ef4444" alt="E-mail" />
 </a>
-<a href="https://wa.me/5522981274142">
-  <img src="https://img.shields.io/badge/WhatsApp-0d1117?style=for-the-badge&logo=whatsapp&logoColor=ef4444" alt="WhatsApp" />
-</a>
-<a href="https://www.linkedin.com/search/results/all/?keywords=maria%20gabriela%20de%20lima%20bonifacio%20crescencio">
+<a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI">
   <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" />
 </a>
 
