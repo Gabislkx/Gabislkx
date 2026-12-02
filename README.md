@@ -40,14 +40,12 @@
 
 <img src="https://ghchart.rshah.org/dc2626/Gabislkx" alt="Calendário de contribuições" width="95%" />
 
-<!--
-COBRINHA: só descomente depois de rodar o workflow snake.yml com sucesso
-e confirmar que a branch "output" existe no repositório.
+
 
 <br /><br />
 
 <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/output/github-snake-dark.svg" alt="Cobrinha de contribuições" width="95%" />
--->
+
 
 </div>
 
