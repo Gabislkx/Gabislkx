@@ -18,8 +18,6 @@
     <td align="center" valign="top">
       <img src="https://count.getloli.com/get/@Gabislkx?theme=rule34" alt="Contador de visitas" />
       <br /><br />
-      <img src="./profile-summary-card-output/radical/3-stats.svg" alt="Estatísticas do GitHub de Gabislkx" />
-      <br /><br />
       <img src="https://streak-stats.demolab.com?user=Gabislkx&theme=radical&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&currStreakNum=ef4444&sideNums=ef4444&sideLabels=c9d1d9&dates=8b949e" alt="Sequência de contribuições de Gabislkx" />
     </td>
     <td align="center" valign="middle">
@@ -36,18 +34,9 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" valign="top">
-      <img src="./profile-summary-card-output/radical/2-most-commit-language.svg" alt="Linguagens mais usadas" />
-    </td>
-    <td align="center" valign="top">
-      <img src="./profile-summary-card-output/radical/1-repos-per-language.svg" alt="Repositórios por linguagem" />
-    </td>
-  </tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Linguagens%20mais%20usadas&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&icon_color=dc2626" alt="Linguagens mais usadas" />
 
-<br />
+<br /><br />
 
 <img src="https://img.shields.io/github/followers/Gabislkx?label=Seguidores&style=for-the-badge&logo=github&logoColor=ef4444&color=dc2626&labelColor=0d1117" alt="Seguidores no GitHub" />
 
@@ -55,9 +44,14 @@
 
 <img src="https://ghchart.rshah.org/ef4444/Gabislkx" alt="Calendário de contribuições" width="95%" />
 
+<!--
+COBRINHA: só descomente depois de rodar o workflow snake.yml com sucesso
+e confirmar que a branch "output" existe no repositório.
+
 <br /><br />
 
 <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/output/github-snake-dark.svg" alt="Cobrinha de contribuições" width="95%" />
+-->
 
 </div>
 
@@ -123,7 +117,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
   <tr>
     <td align="center" width="25%">
       <br />
-      <a href="https://github.com/Gabislkx/NOME-DO-REPO-PORTFOLIO">
+      <a href="https://github.com/Gabislkx?tab=repositories">
         <img src="https://img.shields.io/badge/Portf%C3%B3lio-ef4444?style=for-the-badge&logo=firebase&logoColor=white&labelColor=0d1117" alt="Portfólio" />
       </a>
       <br /><br />
@@ -132,7 +126,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
     </td>
     <td align="center" width="25%">
       <br />
-      <a href="https://github.com/Gabislkx/NOME-DO-REPO-CARDAPIO">
+      <a href="https://github.com/Gabislkx?tab=repositories">
         <img src="https://img.shields.io/badge/Card%C3%A1pio-dc2626?style=for-the-badge&logo=react&logoColor=white&labelColor=0d1117" alt="Cardápio" />
       </a>
       <br /><br />
@@ -141,7 +135,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
     </td>
     <td align="center" width="25%">
       <br />
-      <a href="https://github.com/Gabislkx/NOME-DO-REPO-CINEWOODY">
+      <a href="https://github.com/Gabislkx?tab=repositories">
         <img src="https://img.shields.io/badge/CINEWOODY-b91c1c?style=for-the-badge&logo=themoviedatabase&logoColor=white&labelColor=0d1117" alt="CINEWOODY" />
       </a>
       <br /><br />
@@ -150,7 +144,7 @@ Estudante de **Tecnologia em Sistemas de Computação na UFF** e desenvolvedora 
     </td>
     <td align="center" width="25%">
       <br />
-      <a href="https://github.com/Gabislkx/NOME-DO-REPO-NOX">
+      <a href="https://github.com/Gabislkx?tab=repositories">
         <img src="https://img.shields.io/badge/NOX-ef4444?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0d1117" alt="NOX" />
       </a>
       <br /><br />
