@@ -34,10 +34,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Linguagens%20mais%20usadas&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&icon_color=dc2626" alt="Linguagens mais usadas" />
-
-<br /><br />
-
 <img src="https://img.shields.io/github/followers/Gabislkx?label=Seguidores&style=for-the-badge&logo=github&logoColor=ef4444&color=dc2626&labelColor=0d1117" alt="Seguidores no GitHub" />
 
 <br /><br />
@@ -52,6 +48,73 @@ e confirmar que a branch "output" existe no repositório.
 
 <img src="https://raw.githubusercontent.com/Gabislkx/Gabislkx/output/github-snake-dark.svg" alt="Cobrinha de contribuições" width="95%" />
 -->
+
+</div>
+
+---
+
+<h2 align="center">Linguagens mais usadas</h2>
+
+<!-- BLOCO 1 (baixo risco): mesmo endpoint top-langs que já carregou no seu perfil -->
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&hide_progress=true&langs_count=6&custom_title=Lista&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9&icon_color=dc2626" alt="Linguagens em lista" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=donut&langs_count=6&custom_title=Rosca&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em rosca" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=pie&langs_count=6&custom_title=Pizza&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em pizza" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gabislkx&layout=compact&langs_count=6&custom_title=Compacto&theme=radical&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" alt="Linguagens em barra compacta" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">Mais gráficos</h2>
+
+<!-- BLOCO 2 (médio risco): instância pública diferente. Se algum card quebrar, apague só a <td> dele. -->
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Gabislkx&theme=radical" alt="Repositórios por linguagem" width="400" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Gabislkx&theme=radical" alt="Linguagens por commits" width="400" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gabislkx&theme=radical&utcOffset=-3" alt="Horário mais produtivo" width="400" />
+    </td>
+    <td align="center" valign="top">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Gabislkx&theme=radical" alt="Resumo do perfil" width="400" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<h2 align="center">Troféus</h2>
+
+<!-- BLOCO 3 (médio risco): instância pública de troféus -->
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Gabislkx&theme=radical&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="Troféus do GitHub" width="95%" />
 
 </div>
 
